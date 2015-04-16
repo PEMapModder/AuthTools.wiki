@@ -1,4 +1,4 @@
 AuthTools Documentation
 ===
 
-Please mind going to [the Home page](Home.md) instead.
+Please mind going to [the Home page](Home) instead.
